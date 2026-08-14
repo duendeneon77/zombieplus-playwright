@@ -1,0 +1,82 @@
+{
+  "create": {
+    "title": "Extermínio",
+    "overview": "Um misterioso vírus se espalha pelo Reino Unido, transformando pessoas infectadas em criaturas extremamente violentas. Jim acorda de um coma e descobre que a sociedade entrou em colapso, precisando encontrar outros sobreviventes.",
+    "company": "Fox Entertainment",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/movies/28-days-later.jpg"
+  },
+  "madrugada_dos_mortos": {
+    "title": "Madrugada dos Mortos",
+    "overview": "Um grupo de sobreviventes se refugia dentro de um shopping center enquanto hordas de mortos-vivos tomam conta da cidade.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "/images/movies/dawn-of-the-dead.jpg"
+  },
+  "invasao_zumbi": {
+    "title": "Invasão Zumbi",
+    "overview": "Passageiros de um trem de alta velocidade lutam para sobreviver quando um surto de zumbis se espalha repentinamente pela Coreia do Sul.",
+    "company": "Amazon Studios",
+    "release_year": 2016,
+    "featured": false,
+    "cover": "/images/movies/train-to-busan.jpg"
+  },
+  "todo_mundo_quase_morto": {
+    "title": "Todo Mundo Quase Morto",
+    "overview": "Shaun é um homem comum cuja vida vira um caos quando um apocalipse zumbi começa. Ao lado de seus amigos, ele tenta sobreviver ao surto e proteger as pessoas que ama.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "/images/movies/shaun-of-the-dead.jpg"
+  },
+  "zumbilandia": {
+    "title": "Zumbilândia",
+    "overview": "Um sobrevivente cauteloso atravessa os Estados Unidos infestados de zumbis ao lado de um grupo de companheiros improváveis, seguindo uma série de regras para permanecer vivo.",
+    "company": "Columbia Pictures",
+    "release_year": 2009,
+    "featured": false,
+    "cover": "/images/movies/zombieland.jpg"
+  },
+  "resident_evil_o_hospede_maldito": {
+    "title": "Resident Evil: O Hóspede Maldito",
+    "overview": "Uma equipe militar especial entra em uma instalação subterrânea de pesquisa depois que um vírus mortal escapa e começa a transformar pessoas em criaturas violentas e mortas-vivas.",
+    "company": "Sony Pictures",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "/images/movies/resident-evil.jpg"
+  },
+  "rec": {
+    "title": "REC",
+    "overview": "Uma repórter de televisão e seu cinegrafista acompanham bombeiros até um prédio residencial onde uma misteriosa infecção transforma rapidamente os moradores em criaturas violentas.",
+    "company": "Sony Pictures",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/movies/rec.jpg"
+  },
+  "a_noite_dos_mortos_vivos": {
+    "title": "A Noite dos Mortos-Vivos",
+    "overview": "Um grupo de pessoas se refugia em uma casa enquanto cadáveres reanimados começam a atacar os vivos.",
+    "company": "Warner Bros. Pictures",
+    "release_year": 1968,
+    "featured": false,
+    "cover": "/images/movies/night-of-the-living-dead.jpg"
+  },
+  "exterminio_2": {
+    "title": "Extermínio 2",
+    "overview": "Seis meses após um devastador surto de infecção, sobreviventes tentam reconstruir a sociedade em Londres, mas o vírus mortal ameaça retornar.",
+    "company": "Fox Entertainment",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "/images/movies/28-weeks-later.jpg"
+  },
+  "meu_namorado_e_um_zumbi": {
+    "title": "Meu Namorado é um Zumbi",
+    "overview": "Após o apocalipse zumbi, um jovem morto-vivo chamado R se apaixona por Julie, uma sobrevivente humana. A relação entre os dois começa a provocar uma mudança inesperada no mundo dos mortos-vivos.",
+    "company": "Lionsgate Films",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "/images/movies/warm-bodies.jpg"
+  }
+}
