@@ -7,12 +7,12 @@ test('deve cadastrar um lead na fila de espera', async ({ page }) => {
   const leadName = faker.person.fullName()
   const leadEmail = faker.internet.email()
   
-  await page.landing.visit()
+  await page.leads.visit()
 
-  await page.landing.openLoadModal()
+  await page.leads.openLoadModal()
 
 
-  await page.landing.submitLeadForm(leadName, leadEmail)
+  await page.leads.submitLeadForm(leadName, leadEmail)
 
   const message = "Agradecemos por compartilhar seus dados conosco. Em breve, nossa equipe entrará em contato!"
   await page.toast.containText(message)
@@ -86,9 +86,9 @@ test('não deve cadastrar um lead quando o e-mail ja existe', async ({ page, req
   // await landingPage.openLoadModal()
   // await landingPage.submitLeadForm(leadName, leadEmail)
   //mas assim fica mais robusto.
-  await page.landing.visit()
-  await page.landing.openLoadModal()
-  await page.landing.submitLeadForm(leadName, leadEmail)
+  await page.leads.visit()
+  await page.leads.openLoadModal()
+  await page.leads.submitLeadForm(leadName, leadEmail)
 
   
   const message = "O endereço de e-mail fornecido já está registrado em nossa fila de espera."
@@ -97,14 +97,14 @@ test('não deve cadastrar um lead quando o e-mail ja existe', async ({ page, req
 
 test('não deve cadastrar quando o email é incorreto', async ({ page }) => {
   
-  await page.landing.visit()
+  await page.leads.visit()
 
-  await page.landing.openLoadModal()
+  await page.leads.openLoadModal()
 
-  await page.landing.submitLeadForm("Fernando Papito", "email incorreto")
+  await page.leads.submitLeadForm("Fernando Papito", "email incorreto")
 
   
-  await page.landing.alertHaveText('Email incorreto')
+  await page.leads.alertHaveText('Email incorreto')
 
 
 });
@@ -113,40 +113,40 @@ test('não deve cadastrar quando o email é incorreto', async ({ page }) => {
 test('não deve cadastrar com nome nao preenchido', async ({ page }) => {
   
   
-  await page.landing.visit()
+  await page.leads.visit()
 
-  await page.landing.openLoadModal()
+  await page.leads.openLoadModal()
 
-  await page.landing.submitLeadForm("", "papito@yahoo.com")
+  await page.leads.submitLeadForm("", "papito@yahoo.com")
 
   
-  await page.landing.alertHaveText('Campo obrigatório')
+  await page.leads.alertHaveText('Campo obrigatório')
 
 
 });
 
 test('não deve cadastrar com email nao preenchido', async ({ page }) => {
   
-  await page.landing.visit()
+  await page.leads.visit()
 
-  await page.landing.openLoadModal()
+  await page.leads.openLoadModal()
 
-  await page.landing.submitLeadForm("Fernando Papito", "")
+  await page.leads.submitLeadForm("Fernando Papito", "")
 
   
-  await page.landing.alertHaveText('Campo obrigatório')
+  await page.leads.alertHaveText('Campo obrigatório')
 
 
 });
 test('não deve cadastrar quando nenhum dos campos é preenchido', async ({ page }) => {
   
-  await page.landing.visit()
+  await page.leads.visit()
 
-  await page.landing.openLoadModal()
+  await page.leads.openLoadModal()
 
-  await page.landing.submitLeadForm("", "")
+  await page.leads.submitLeadForm("", "")
 
-  await page.landing.alertHaveText(["Campo obrigatório", "Campo obrigatório"])
+  await page.leads.alertHaveText(["Campo obrigatório", "Campo obrigatório"])
   
 });
 

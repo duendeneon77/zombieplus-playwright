@@ -1,6 +1,9 @@
 import {expect} from '@playwright/test'
 
-export class LandingPage {
+export class Leads {
+    //ante essa classe se chamada LandingPage
+    //mas para nao ter de fazer funcionalidades por paginas
+    //mudamos a pasta pages para actions. 
 
     constructor(page){
         this.page = page
